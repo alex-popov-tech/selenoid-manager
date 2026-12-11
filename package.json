@@ -37,7 +37,7 @@
     "del": "5.1.0",
     "got": "10.6.0",
     "tar-fs": "2.0.0",
-    "unzipper": "0.10.10",
+    "unzipper": "0.12.4",
     "yargs": "15.1.0"
   },
   "devDependencies": {
